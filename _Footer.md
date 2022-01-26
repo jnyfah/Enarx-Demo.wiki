@@ -1,1 +1,1 @@
-![Enarx](https://raw.githubusercontent.com/jnyfah/Enarx-Demo/main/static/img/enarx-black-400-bg.png)![](https://raw.githubusercontent.com/jnyfah/Enarx-Demo/main/static/img/enarx-black-400.png)
+![](https://raw.githubusercontent.com/jnyfah/Enarx-Demo/main/static/img/enarx-black-400.png)
