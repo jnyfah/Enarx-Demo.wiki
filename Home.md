@@ -18,7 +18,7 @@ Welcome to the Enarx-Demo wiki!   - (Brief intro to enarx with a simple demo, ho
 
 ## What Is Enarx?
 
-Enarx is a framework for deploying or running TEE's instances without the need to rewrite application or implement attestation diffrently. ou might wonder what are TEE's, TEE stands for "Trusted Execution Enviroment", it iss a secure area in the main processor and guranteed that data and and code loaded into it are protected with respect to confidetiality and integrity, for more info check [here](https://github.com/jnyfah/Enarx-Demo/wiki/_Footer.md)
+Enarx is a framework for deploying or running TEE's instances without the need to rewrite application or implement attestation diffrently. ou might wonder what are TEE's, TEE stands for "Trusted Execution Enviroment", it iss a secure area in the main processor and guranteed that data and and code loaded into it are protected with respect to confidetiality and integrity, for more info check [here](https://github.com/jnyfah/Enarx-Demo/wiki/_Footer)
 
 <a name="purpose" />
 
