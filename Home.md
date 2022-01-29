@@ -32,7 +32,7 @@ To understand Enarx purpose you first have to understand what confidential compu
 When you run workload on a system on the cloud or on local device, there are lots and lots of layers with probably diffrent owners as shown in the figure below, from hardware vendors to Cloud Service Providers  to middleware vendors to Operating System vendors to application vendors to you, the workload owner. This means you need to trust every single layer, and the owner of every single layer, not only to do what they say they will do, but also not to be compromised.  This is a big stretch when it comes to running sensitive workloads. So here is where Enarx comes in. Enarx is a project which is trying to address this problem of having to trust all of 
 those layers with the help of Trusted Execution Enviroments, you can read more on [Mike Bursell's articles](https://aliceevebob.com/2019/05/07/announcing-enarx/).
 <p>
-  <img alt="Light" src="images/cloud-container-arch.png">
+  <img alt="Light" src="images/classic-cloud-virt-arch-1.png">
 &nbsp; &nbsp; &nbsp; &nbsp;
   <img alt="Dark" src="images/reduced-arch.png">
 </p>
