@@ -21,7 +21,7 @@ Go to [rust-lang.org](https://www.rust-lang.org/tools/install) and follow the in
 install WASM Pack
 
 ```bash
-cargo install wasm-pack
+curl https://wasmtime.dev/install.sh -sSf | bash
 ```
 #### Code
 
@@ -35,7 +35,7 @@ cargo install wasm-pack
 install a WASI-enabled Rust toolchai
 ```
 rustup target add wasm32-wasi
-cargo build --target wasm32-wasi
+cargo build --release --target=wasm32-wasi
 ```
 We should now have the WebAssembly module created in target/wasm32-wasi/debug
 
