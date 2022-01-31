@@ -18,11 +18,16 @@ Go to [rust-lang.org](https://www.rust-lang.org/tools/install) and follow the in
 
 #### WebAssembly System Interface (WASI)
 
-install WASM Pack
+install Wastime
 
 ```bash
 curl https://wasmtime.dev/install.sh -sSf | bash
 ```
+
+#### Install Enarx
+ 
+ Visit [Enarx Project home page](https://enarx.dev/docs/Installation/Enarx) and follow the instructons
+
 #### Code
 
 ```bash
