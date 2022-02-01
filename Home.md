@@ -1,4 +1,4 @@
-Welcome to the Enarx-Demo wiki!   - (Brief intro to enarx with a simple demo, hope you enjoy it :smile:)
+Welcome to the Enarx-Demo wiki!   - (Brief intro to Enarx with a simple demo, hope you enjoy it :smile:)
 
 <p>
   <img alt="Light" src="images/enarx-black-400-bg.png">
@@ -18,13 +18,13 @@ Welcome to the Enarx-Demo wiki!   - (Brief intro to enarx with a simple demo, ho
 
 ## What Is Enarx?
 
-Enarx is a framework for deploying or running TEE's instances without the need to rewrite application or implement attestation diffrently. You might wonder what are TEE's, TEE stands for "Trusted Execution Enviroment", it is a secure area in the main processor and guranteed that data and and code loaded into it are protected with respect to confidetiality and integrity, for more info check [the enarx official website](https://enarx.dev/)
+Enarx is a framework for deploying or running TEE's instances without the need to rewrite application or implement attestation diffrently. You might wonder what are TEE's, TEE stands for "Trusted Execution Enviroment", it is a secure area in the main processor and guranteed that data and and code loaded into it are protected with respect to confidetiality and integrity, for more info check [the Enarx official website](https://enarx.dev/)
 
 <a name="purpose" />
 
 ## What Is Enarx For?
 
-To understand Enarx purpose you first have to understand what confidential computing is, it is simply the protection of data in use by performing computation in hardware based Trusted Execution Enviroments (TEE), so enarx is one of the projects under confidential computing that aim to simplify the deployment of your workload into the TEE from various silicon vendors. To learn more about Confidential Computing and TEE's check out the [official website](https://confidentialcomputing.io/) or vist my blog post on [C3](https://jnyfah.github.io/blog-post2.html) and [TEE's](https://jnyfah.github.io/blog-post3.html)
+To understand Enarx purpose you first have to understand what confidential computing is, it is simply the protection of data in use by performing computation in hardware based Trusted Execution Enviroments (TEE), so Enarx is one of the projects under confidential computing that aim to simplify the deployment of your workload into the TEE from various silicon vendors. To learn more about Confidential Computing and TEE's check out the [official website](https://confidentialcomputing.io/) or vist my blog post on [C3](https://jnyfah.github.io/blog-post2.html) and [TEE's](https://jnyfah.github.io/blog-post3.html)
 
 <a name="problem" />
 
@@ -37,7 +37,7 @@ those layers with the help of Trusted Execution Enviroments, you can read more o
   <img alt="Dark" src="images/reduced-arch.png">
 </p>
 
-Running an application in TEE's is not that simple as there are diffrent silicon vendors with diffrent TEE's that means you need to develop you application specific to that platform, which means no portability. Enarx to the rescue! enarx also solves this problem by letting you set you compiled target to web assembly (a portable compilation target for running applications in the browser) we use WASI, a we assembly system interface that allows we assembly outside oth the browser, check out demos created by outreachy applicants on how to compile diffrent programming languages to WASI [here](https://github.com/enarx/outreachy)
+Running an application in TEE's is not that simple as there are diffrent silicon vendors with diffrent TEE's that means you need to develop you application specific to that platform, which means no portability. Enarx to the rescue! Enarx also solves this problem by letting you set you compiled target to web assembly (a portable compilation target for running applications in the browser) we use WASI, a we assembly system interface that allows we assembly outside oth the browser, check out demos created by outreachy applicants on how to compile diffrent programming languages to WASI [here](https://github.com/enarx/outreachy)
 
 <a name="how" />
 

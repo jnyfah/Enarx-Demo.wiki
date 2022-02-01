@@ -6,7 +6,7 @@ The decision tree Algorithm belongs to the family of supervised machine learning
 
 A decision tree for regression algorithm was created and dataset split to training and testing set, see full code [here]()
 
-In this demo, the workload (model and dataset) will be delpoyed to the TEE using enarx, and the model will trained using the dataet in the TEE with ensures confidentiality and integrity.
+In this demo, the workload (model and dataset) will be delpoyed to the TEE using Enarx, and the model will trained using the dataet in the TEE with ensures confidentiality and integrity.
 
 ## Environment setup
 
@@ -46,5 +46,5 @@ We should now have the WebAssembly module created in target/wasm32-wasi/debug
 
 #### Executing in wasmtime runtime
 ```
-wasmtime --dir=. target/wasm32-wasi/debug/Enarx-Demo.wasm data/diabetes.csv
+wasmtime --dir=. target/wasm32-wasi/release/Enarx-Demo.wasm data/diabetes.csv
 ```
