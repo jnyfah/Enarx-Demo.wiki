@@ -1,13 +1,4 @@
-[[images/diabetes.jpeg]]
-
-Diabetes is a chronic condition in which the body develops a resistance to insulin, a hormone which converts food into glucose. This demo intends to  create a model using decision tree algorithm on the [PIMA Indian Diabetes dataset](https://www.kaggle.com/uciml/pima-indians-diabetes-database) to predict if a particular observation is at a risk of developing diabetes, given the independent factors.
-
-The decision tree Algorithm belongs to the family of supervised machine learning algorithms, it can be used for both a classification problems as well as for regression problems. It is a tree-structured classifier, where internal nodes represent the features of a dataset, branches represent the decision rules and each leaf node represents the outcome. You can read more on decision algorithm trees [here](https://towardsdatascience.com/a-guide-to-decision-trees-for-machine-learning-and-data-science-fe2607241956)
-
-A decision tree for regression algorithm was created and dataset split to training and testing set, see full code [here]()
-
-In this demo, the workload (model and dataset) will be delpoyed to the TEE using Enarx, and the model will trained using the dataet in the TEE with ensures confidentiality and integrity.
-
+[[images/enarx_simple_to_use_home.png]]
 ## Environment setup
 
 To compile this demo, you must install the following.
