@@ -56,3 +56,5 @@ enarx run target/wasm32-wasi/release/fibonacci.wasm
 ```
 
 If you want to suppress the debug output, `add 2>/dev/null`.
+
+Congratulations :partying_face:, you made it !!
